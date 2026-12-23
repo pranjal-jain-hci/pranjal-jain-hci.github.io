@@ -73,7 +73,7 @@
   type: time_table
   contents:
     - title: PhD Researcher
-      institution: Swansea University / EPSRC CDT, Swansea, UK
+      institution: Swansea University / EPSRC CDT, Bay Campus, Swansea SA1 8EN, UK
       year: 2023-present
       description:
         - Conduct interdisciplinary HCI/CSCW research on capturing tacit knowledge in community electronics repair settings; research supported by BT Labs.
@@ -112,7 +112,7 @@
       description:
         - Built a platform for college events and student engagement.
     - title: Graduate Engineer Trainee
-      institution: Idea Cellular Ltd., Perungudi, Chennai, India
+      institution: Idea Cellular Ltd., Perungudi, Chennai 600096, India
       year: 2015-2016
       description:
         - Work in the Radio Frequency Planning Department.
