@@ -61,9 +61,12 @@
 - title: Professional development
   type: time_table
   contents:
-    - title: Continuing Education Programme, Management Skills for Entrepreneurial Ventures
-      institution: Indian Institute of Technology Delhi (IIT Delhi), India
+    - title: SIMAP, Management Skill Formation Programme for Entrepreneurial Ventures
+      institution: Continuing Education Programme (CEP), Indian Institute of Technology Delhi (IIT Delhi), India
       year: 2016
+      description:
+        - Run by IIT Delhi's Continuing Education Programme with SIDBI (Small Industries Development Bank of India).
+        - Management training for starting and running small enterprises, covering general management and entrepreneurship development.
     - title: Diploma in Product Design, Industrial and Product Design
       institution: CADD Centre, India
       year: 2016
